@@ -2,6 +2,10 @@
 
 Rain on glass over a view you choose, with a looping rain recording.
 
+| Desktop | Mobile |
+| --- | --- |
+| <img src="docs/screenshots/desktop.png" alt="Window Rain on desktop: blurred village pond seen through rain-streaked glass, play button and volume slider centred, photo picker and controls in a bottom bar" width="600"> | <img src="docs/screenshots/mobile.png" alt="Window Rain on a phone: village gate behind rainy glass, play button and volume slider, thumbnails and two-column controls in the bottom bar" width="220"> |
+
 - WebGL drops via [raindrop-fx](https://github.com/SardineFish/raindrop-fx) (MIT, vendored in `vendor/raindrop-fx/`), with a Canvas 2D fallback when WebGL2 is unavailable.
 - Three built-in photo views (village pond, lotus garden, village gate), plus your own photo (upload button or drag and drop).
 - Endless rain audio: the 34-min track loops if present, otherwise an 82 s public-domain clip crossfaded into a seamless loop; synthesized rain is layered on top as the Rain slider rises.
@@ -41,6 +45,7 @@ assets/audio/rain-long.m4a  34-min rain track, played first (personal copy, git-
 assets/audio/rain.m4a       82 s public-domain fallback, crossfaded into a seamless loop
 assets/images/        built-in photo views
 vendor/raindrop-fx/   raindrop-fx 1.0.8 browser bundle + LICENSE
+docs/screenshots/     README screenshots (desktop 1440x900, mobile 390x844 @2x)
 ```
 
 ## Customize
