@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Window Rain</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true" hidden></canvas>
+<div class="ui" id="ui">
+  <div class="center">
+    <button class="play" id="play" aria-label="Play rain sound"><svg viewBox="0 0 24 24" id="ico"><path d="M8 5v14l11-7z"/></svg></button>
+    <div class="vol">
+      <button class="vbtn" id="volMin" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M3 9.5h3.2L11 5.5v13l-4.8-4H3z"/></svg></button>
+      <input type="range" class="vslider" id="vol" min="0" max="1" step="0.01" value="0.7" aria-label="Volume">
+      <button class="vbtn" id="volMax" aria-label="Full volume"><svg viewBox="0 0 24 24"><path d="M3 9.5h3.2L11 5.5v13l-4.8-4H3z"/><path class="w" d="M14 9.5a3.5 3.5 0 0 1 0 5M16.5 7a7 7 0 0 1 0 10M19 4.5a10.5 10.5 0 0 1 0 15"/></svg></button>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="scenes" id="scenes"></div>
+    <div class="ctl">
+      <label>Rain <input type="range" id="rain" min="0.1" max="1" step="0.01" value="0.6"></label>
+      <label>Blur <input type="range" id="blurLvl" min="0" max="6" step="1" value="4" aria-label="Background blur"></label>
+      <label><input type="checkbox" class="sw" id="cycle"> Rotate views</label>
+      <button class="icon" id="fs" aria-label="Full screen" title="Full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </div>
+</div>
+<div id="pagebar" aria-hidden="true"><i></i></div>
+<script src="vendor/raindrop-fx/index.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
