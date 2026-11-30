@@ -60,13 +60,23 @@ input.vslider::-moz-range-thumb{width:34px;height:24px;border-radius:12px;backgr
 .drop-note{flex:0 0 auto;align-self:center;font-size:12px;line-height:1.3;color:var(--dim);white-space:nowrap;transition:color .2s}
 .bar.dragging .tile.add{border:2px solid var(--accent);background:rgba(156,195,255,.18)}
 .bar.dragging .drop-note{color:var(--accent)}
+/* tablet / narrow desktop: one row doesn't fit, so stack two full-width rows instead of a ragged wrap */
+@media(min-width:641px) and (max-width:1219px) and (min-height:521px){
+.bar{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding:14px 16px}
+.scenes{gap:10px}
+.tile{width:104px;height:66px}
+.ctl{display:flex;flex-wrap:nowrap;gap:28px;font-size:14px}
+.ctl label:nth-child(-n+2){flex:1 1 0}
+.ctl label:nth-child(-n+2) input[type=range]{flex:1 1 auto;width:auto}
+.ctl .icon{margin-left:auto}
+}
 /* touch screens can't drag files in */
 @media(hover:none){.drop-note{display:none}}
 @media(max-width:640px){
 .center{gap:22px}
 .play{width:120px;height:120px;border-width:5px}
 .play svg{width:52px;height:52px}
-.bar{display:grid;gap:12px;width:calc(100% - 24px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));margin-bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:12px;border-radius:16px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:calc(100% - 24px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));margin-bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:12px;border-radius:16px}
 .scenes{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(64px,1fr);gap:8px}
 .tile{width:auto;height:auto;aspect-ratio:3/2}
 .drop-note{display:none}
